@@ -1,0 +1,7 @@
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\bin\Debug\ejercicioy1y2.exe.config
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\bin\Debug\ejercicioy1y2.exe
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\bin\Debug\ejercicioy1y2.pdb
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\obj\Debug\ejercicioy1y2.csproj.AssemblyReference.cache
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\obj\Debug\ejercicioy1y2.csproj.CoreCompileInputs.cache
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\obj\Debug\ejercicioy1y2.exe
+C:\Users\W10\Desktop\Semana5\ejercicioy1y2\ejercicioy1y2\obj\Debug\ejercicioy1y2.pdb
